@@ -131,7 +131,7 @@ const loadShowDetail = async () => {
     const bookingLinks = document.querySelectorAll("a[href*='contact']");
     bookingLinks.forEach(link => {
       if (link.href.includes("?show=")) return; // Skip if already has a parameter
-      link.href = window.resolveSitePath(`../../contact/?show=${encodeURIComponent(show.slug)}`);
+      link.href = window.resolveSitePath(`contact/?show=${encodeURIComponent(show.slug)}`);
     });
 
     // Inject structured data

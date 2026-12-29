@@ -24,15 +24,44 @@
     "@context": "https://schema.org",
     "@graph": [
       {"@type":"WebSite","@id":"https://achangeofplansmusic.com/#website","url":"https://achangeofplansmusic.com/","name":"A Change Of Plans"},
-      {"@type":["Organization","MusicGroup"],"@id":"https://achangeofplansmusic.com/#group","name":"A Change Of Plans","url":"https://achangeofplansmusic.com/","logo":"https://achangeofplansmusic.com/images/colored-logo.svg","image":"https://achangeofplansmusic.com/images/a-change-of-plans-live-3.jpg","description":"Northwest Ohio live music duo featuring Devin Frank and Kendra German on lead vocals, piano, and guitar.","member":[{"@type":"Person","name":"Devin Frank"},{"@type":"Person","name":"Kendra German"}],"genre":["Pop","Rock","Country","Classic favorites","Christian music"],"areaServed":["Northwest Ohio","Toledo","Genoa","Oak Harbor","Port Clinton","Fremont","Bowling Green","Ottawa County","Wood County","Lucas County","Sandusky County"],"sameAs":["https://www.facebook.com/AChangeOfPlans419","https://www.instagram.com/AChangeofPlansduo"]},
+      {"@type":["Organization","MusicGroup"],"@id":"https://achangeofplansmusic.com/#group","name":"A Change Of Plans","url":"https://achangeofplansmusic.com/","logo":"https://achangeofplansmusic.com/images/colored-logo.svg","image":"https://achangeofplansmusic.com/images/a-change-of-plans-live-3.jpg","description":"Northwest Ohio live music duo featuring Devin Frank and Kendra German on lead vocals, piano, and guitar.","member":[{"@type":"Person","name":"Devin Frank","url":"https://devinfranklive.com/about","@id":"https://devinfranklive.com/#devin"},{"@type":"Person","name":"Kendra German"}],"genre":["Pop","Rock","Country","Classic favorites","Christian music"],"areaServed":["Northwest Ohio","Toledo","Genoa","Oak Harbor","Port Clinton","Fremont","Bowling Green","Ottawa County","Wood County","Lucas County","Sandusky County"],"sameAs":["https://www.facebook.com/AChangeOfPlans419","https://www.instagram.com/AChangeofPlansduo"]},
       {"@type":"Service","@id":"https://achangeofplansmusic.com/#service","name":"A Change Of Plans Live Music","serviceType":"Solo and duo live music","provider":{"@id":"https://achangeofplansmusic.com/#group"},"areaServed":"Northwest Ohio"}
     ]
   }
   </script>
+  <meta name="robots" content="max-image-preview:large">
 </head>
 <body data-page="home" data-site-root=".">
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <div data-site-header></div>
+  <div data-site-header>
+    <header class="site-header">
+      <div class="container site-header-inner">
+        <a class="brand-lockup" href="/" aria-label="A Change Of Plans home">
+          <img class="brand-mark" src="/images/colored-logo.svg" width="1024" height="1024" alt="" aria-hidden="true">
+          <span><strong>A Change Of Plans</strong><span>Live music for Northwest Ohio</span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation" hidden>
+          <a href="/">Home</a>
+          <a href="/about/">About</a>
+          <a href="/signature-shows/">Signature Shows</a>
+          <details class="nav-group">
+            <summary>Events</summary>
+            <div class="nav-submenu">
+              <a href="/weddings-private-events/">Weddings &amp; Private Events</a>
+              <a href="/restaurants-bars/">Restaurants &amp; Bars</a>
+              <a href="/festivals-community-events/">Festivals &amp; Community Events</a>
+              <a href="/churches/">Churches</a>
+            </div>
+          </details>
+          <a href="/shows/">Shows</a>
+          <a href="/song-list/">Song List</a>
+          <a href="/reviews/">Reviews</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/contact/" class="nav-cta">Book Us</a>
+        </nav>
+      </div>
+    </header></div><noscript><style>.nav-toggle{display:none}.site-header-inner{flex-wrap:wrap}nav.site-nav[hidden]{display:flex!important;flex-wrap:wrap;position:static}</style></noscript>
   <main id="main-content">
     <section class="hero-booking">
       <div class="container hero-booking-grid">
@@ -49,7 +78,7 @@
         </div>
         <!-- FUTURE MEDIA: replace this image path with the professional duo portrait. -->
         <figure class="hero-photo" style="--media-position: center 35%;">
-          <img src="images/a-change-of-plans-live-1.jpg" width="768" height="960" fetchpriority="high" decoding="async" alt="Devin Frank and Kendra German together beside microphones and a keyboard at a Northwest Ohio venue">
+          <picture style="display:contents"><source type="image/webp" srcset="/images/a-change-of-plans-live-1-480.webp 480w, /images/a-change-of-plans-live-1-768.webp 768w" sizes="(max-width: 760px) calc(100vw - 48px), 520px"><img src="images/a-change-of-plans-live-1.jpg" width="768" height="960" fetchpriority="high" decoding="async" alt="Devin Frank and Kendra German together beside microphones and a keyboard at a Northwest Ohio venue"></picture>
           <figcaption>Devin Frank and Kendra German of A Change Of Plans.</figcaption>
         </figure>
       </div>
@@ -124,7 +153,7 @@
           <video
             controls
             playsinline
-            preload="metadata"
+            preload="none"
             poster="assets/images/a-change-of-plans-live-demo-poster.webp"
             src="assets/video/a-change-of-plans-live-demo-2026.mp4"
             aria-label="A Change Of Plans live performance demo reel"
@@ -162,7 +191,9 @@
     <section class="section" id="signature-shows-preview">
       <div class="container">
         <div class="section-heading"><p class="eyebrow">One Band. Multiple Experiences.</p><h2>More Than a Setlist</h2><p>Sometimes an event needs more than great live music—it needs a theme people can immediately understand. Our Signature Shows turn the A Change Of Plans sound into focused, bookable experiences built around familiar music, from Women of Country and 90s nostalgia to piano-bar singalongs and songs nearly everyone knows.</p></div>
-        <div class="signature-show-preview-grid" data-featured-shows-preview></div>
+        <div class="signature-show-preview-grid" data-featured-shows-preview><article class="featured-show-card"><figure class="show-card-image"><div class="show-image-placeholder" aria-hidden="true"></div><figcaption class="show-card-title">Women of Country</figcaption></figure><div class="show-card-content"><p class="show-description">A celebration of the women who shaped country music, from timeless country classics to modern favorites.</p><div class="show-venue-tags"><span class="venue-tag">Wineries</span><span class="venue-tag">Festivals</span></div><a class="button button-secondary" href="/signature-shows/women-of-country/">View Women of Country</a></div></article>
+<article class="featured-show-card"><figure class="show-card-image"><div class="show-image-placeholder" aria-hidden="true"></div><figcaption class="show-card-title">90s Acoustic Rewind</figcaption></figure><div class="show-card-content"><p class="show-description">The songs you remember from the 1990s, reimagined through acoustic guitar, piano and vocals.</p><div class="show-venue-tags"><span class="venue-tag">Breweries and wineries</span><span class="venue-tag">Festivals</span></div><a class="button button-secondary" href="/signature-shows/90s-acoustic-rewind/">View 90s Acoustic Rewind</a></div></article>
+<article class="featured-show-card"><figure class="show-card-image"><div class="show-image-placeholder" aria-hidden="true"></div><figcaption class="show-card-title">Songs Everyone Knows</figcaption></figure><div class="show-card-content"><p class="show-description">A crowd-friendly show filled with songs people recognize within the first few notes.</p><div class="show-venue-tags"><span class="venue-tag">Festivals</span><span class="venue-tag">Community concerts</span></div><a class="button button-secondary" href="/signature-shows/songs-everyone-knows/">View Songs Everyone Knows</a></div></article></div>
         <div class="button-row button-row-centered"><a class="button button-primary" href="signature-shows/">Explore All Signature Shows</a></div>
       </div>
     </section>
@@ -187,7 +218,7 @@
           <div class="music-schedule-booking"><a class="button button-primary" href="shows/">View Upcoming Shows</a></div>
         </div>
         <div class="music-schedule-results">
-          <div class="panel-list music-event-list" id="schedule-event-list" data-events-list data-event-category="music" aria-live="polite"></div>
+          <div class="panel-list music-event-list" id="schedule-event-list" data-events-list data-event-category="music" aria-live="polite"><p><a href="/shows/">See the full schedule</a></p></div>
           <button class="button button-secondary schedule-toggle" type="button" data-schedule-toggle aria-expanded="false" aria-controls="schedule-event-list" hidden>View All Upcoming Shows</button>
         </div>
       </div>
@@ -202,9 +233,9 @@
 </div>
         <!-- PERFORMANCE MEDIA: replace individual images here as stronger live photography becomes available. -->
         <div class="photo-preview">
-          <figure><img src="images/a-change-of-plans-live-1.jpg" width="768" height="960" loading="lazy" decoding="async" alt="Devin Frank and Kendra German standing beside microphones and a keyboard at a Northwest Ohio venue"></figure>
-          <figure style="--media-position: center 24%;"><img src="images/a-change-of-plans-live-2.jpg" width="1536" height="2048" loading="lazy" decoding="async" alt="A Change Of Plans performing live with keyboard and lead vocals"></figure>
-          <figure style="--media-position: center 24%;"><img src="images/a-change-of-plans-live-3.jpg" width="1536" height="2048" loading="lazy" decoding="async" alt="Devin Frank and Kendra German together at a formal indoor keyboard setup"></figure>
+          <figure><picture style="display:contents"><source type="image/webp" srcset="/images/a-change-of-plans-live-1-480.webp 480w, /images/a-change-of-plans-live-1-768.webp 768w" sizes="(max-width: 760px) calc(100vw - 48px), 520px"><img src="images/a-change-of-plans-live-1.jpg" width="768" height="960" loading="lazy" decoding="async" alt="Devin Frank and Kendra German standing beside microphones and a keyboard at a Northwest Ohio venue"></picture></figure>
+          <figure style="--media-position: center 24%;"><picture style="display:contents"><source type="image/webp" srcset="/images/a-change-of-plans-live-2-480.webp 480w, /images/a-change-of-plans-live-2-960.webp 960w" sizes="(max-width: 760px) calc(100vw - 48px), 360px"><img src="images/a-change-of-plans-live-2.jpg" width="1536" height="2048" loading="lazy" decoding="async" alt="A Change Of Plans performing live with keyboard and lead vocals"></picture></figure>
+          <figure style="--media-position: center 24%;"><picture style="display:contents"><source type="image/webp" srcset="/images/a-change-of-plans-live-3-480.webp 480w, /images/a-change-of-plans-live-3-960.webp 960w" sizes="(max-width: 760px) calc(100vw - 48px), 360px"><img src="images/a-change-of-plans-live-3.jpg" width="1536" height="2048" loading="lazy" decoding="async" alt="Devin Frank and Kendra German together at a formal indoor keyboard setup"></picture></figure>
         </div>
       </div>
     </section>
@@ -238,8 +269,8 @@
     </section>
   </main>
   <div data-site-footer></div>
-  <script type="module" src="assets/js/main.js"></script>
-  <script type="module" src="assets/js/events.js"></script>
-  <script type="module" src="assets/js/featured-shows.js"></script>
+  <script type="module" src="assets/js/main.js?v=20261229a"></script>
+  <script type="module" src="assets/js/events.js?v=20261229a"></script>
+  <script type="module" src="assets/js/featured-shows.js?v=20261229a"></script>
 </body>
 </html>

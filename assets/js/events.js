@@ -180,6 +180,10 @@ const renderEvents = async () => {
     const todayKey = getTodayKey();
     const items = (Array.isArray(payload.events) ? payload.events : [])
       .filter((event) => event.category === category)
+      .map(event => ({ ...event,
+        title: event.title?.replace(/\bA Change\. of Plans\b/g, "A Change of Plans"),
+        time: String(event.time ?? "").replace(/\s*[-–]\s*(?=\d{1,2}:\d{2})/g, " – ")
+      }))
       .filter((event) => event.date >= todayKey)
       .sort((left, right) => left.date.localeCompare(right.date));
 

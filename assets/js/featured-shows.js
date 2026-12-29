@@ -20,7 +20,7 @@ const renderFeaturedShowCard = (show) => {
         <div class="show-venue-tags">
           ${show.idealFor.slice(0, 2).map(venue => `<span class="venue-tag">${escapeHtml(venue)}</span>`).join("")}
         </div>
-        <a class="button button-secondary" href="${escapeHtml(showUrl)}">View Show</a>
+        <a class="button button-secondary" href="${escapeHtml(showUrl)}">View ${escapeHtml(show.title)}</a>
       </div>
     </article>
   `;

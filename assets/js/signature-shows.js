@@ -43,7 +43,7 @@ const renderShowCard = (show) => {
 
 const loadShowCards = async () => {
   try {
-    const response = await fetch(window.resolveSitePath("../data/signature-shows.json"));
+    const response = await fetch(window.resolveSitePath("data/signature-shows.json"));
     const data = await response.json();
     
     if (showsContainer && data.shows) {
@@ -53,7 +53,7 @@ const loadShowCards = async () => {
     }
   } catch (error) {
     console.error("Error loading signature shows:", error);
-    if (showsContainer) {
+    if (showsContainer && !showsContainer.children.length) {
       showsContainer.innerHTML = "<p>Unable to load shows. Please try again later.</p>";
     }
   }

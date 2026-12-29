@@ -81,7 +81,7 @@ if (footerTarget) {
             <p><a href="${resolveSitePath("/reviews/")}">Reviews</a></p>
             <p><a href="${resolveSitePath("/live/")}">At the Show</a></p>
             <p><a href="https://www.facebook.com/AChangeOfPlans419" target="_blank" rel="noreferrer">Facebook</a> · <a href="https://www.instagram.com/AChangeofPlansduo" target="_blank" rel="noreferrer">Instagram</a></p>
-            <a class="button button-primary footer-cta" href="${resolveSitePath("/contact/")}">Check Availability</a>
+            <a class="button button-primary footer-cta" href="${resolveSitePath("/contact/")}">Contact the Duo</a>
           </div>
         </div>
         <div class="footer-newsletter" data-newsletter-signup="a-change-of-plans" data-title="Get show dates first" data-description="New public shows and the songs we just added, a few times a year." data-button="Sign me up" data-theme="dark"></div>
@@ -114,6 +114,12 @@ if (navToggle && siteNav) {
     const expanded = navToggle.getAttribute("aria-expanded") === "true";
     navToggle.setAttribute("aria-expanded", String(!expanded));
     siteNav.hidden = expanded;
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && window.innerWidth < 960 && !siteNav.hidden) {
+      closeNav();
+      navToggle.focus();
+    }
   });
   siteNav.querySelectorAll("a").forEach((item) => item.addEventListener("click", () => {
     if (window.innerWidth < 960) closeNav();
