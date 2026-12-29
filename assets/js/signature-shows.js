@@ -47,9 +47,9 @@ const loadShowCards = async () => {
     const data = await response.json();
     
     if (showsContainer && data.shows) {
-      showsContainer.innerHTML = data.shows
-        .map(show => renderShowCard(show))
-        .join("");
+      const next = data.shows.map(renderShowCard).join("");
+      const normalize = html => html.replace(/>\s+</g, "><").replaceAll('href="/signature-shows/', 'href="../signature-shows/').trim();
+      if (normalize(showsContainer.innerHTML) !== normalize(next)) showsContainer.innerHTML = next;
     }
   } catch (error) {
     console.error("Error loading signature shows:", error);

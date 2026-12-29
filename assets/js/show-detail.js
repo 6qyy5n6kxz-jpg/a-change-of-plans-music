@@ -76,16 +76,16 @@ const loadShowDetail = async () => {
     // Update page content
     const titleElements = document.querySelectorAll("[data-show-title], [data-show-title-h1]");
     titleElements.forEach(el => {
-      el.textContent = show.title;
+      if (el.textContent !== show.title) el.textContent = show.title;
     });
 
     const shortDescEl = document.querySelector("[data-show-short-description]");
-    if (shortDescEl) {
+    if (shortDescEl && shortDescEl.textContent !== show.shortDescription) {
       shortDescEl.textContent = show.shortDescription;
     }
 
     const experienceLabelEl = document.querySelector("[data-show-experience-label]");
-    if (experienceLabelEl) {
+    if (experienceLabelEl && experienceLabelEl.textContent !== show.experienceLabel) {
       experienceLabelEl.textContent = show.experienceLabel;
     }
 
@@ -103,7 +103,7 @@ const loadShowDetail = async () => {
     }
 
     const descriptionEl = document.querySelector("[data-show-description]");
-    if (descriptionEl) {
+    if (descriptionEl && descriptionEl.textContent.trim() !== show.longDescription.trim()) {
       descriptionEl.innerHTML = `<p>${escapeHtml(show.longDescription)}</p>`;
     }
 
