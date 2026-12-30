@@ -681,6 +681,11 @@ body[data-show-theme="home-for-the-holidays"] .page-hero-music {
     linear-gradient(135deg, rgba(67, 86, 72, .98), rgba(112, 54, 54, .94));
 }
 
+body[data-show-theme="worship"] .page-hero-music {
+  background:
+    linear-gradient(135deg, rgba(44, 62, 96, .98), rgba(120, 96, 52, .94));
+}
+
 @media (min-width: 680px) {
   .related-show-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -888,6 +893,10 @@ body[data-page="signature-shows"] .button-on-dark:focus-visible {
 
 .show-card[data-show-card-theme="home-for-the-holidays"] .show-card-poster {
   background: linear-gradient(135deg, rgba(67, 86, 72, .99), rgba(112, 54, 54, .95));
+}
+
+.show-card[data-show-card-theme="worship"] .show-card-poster {
+  background: linear-gradient(135deg, rgba(44, 62, 96, .99), rgba(120, 96, 52, .95));
 }
 
 .signature-guide-heading {

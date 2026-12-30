@@ -238,6 +238,46 @@
       "metaTitle": "Home for the Holidays | Signature Live Music Show | A Change Of Plans",
       "metaDescription": "Book Home for the Holidays by A Change Of Plans, featuring seasonal favorites and singalongs for Northwest Ohio churches, venues and private gatherings.",
       "imageAlt": "Home for the Holidays Signature Show by A Change Of Plans"
+    },
+    {
+      "id": "worship",
+      "slug": "worship",
+      "title": "Worship",
+      "featured": false,
+      "shortDescription": "Hymns and modern worship songs for services, church events and faith-based gatherings, led on piano and acoustic guitar with two voices.",
+      "experienceLabel": "Hymns • Modern Worship • Congregational",
+      "experienceHighlights": [
+        "Beloved hymns and modern worship favorites",
+        "Songs a congregation can sing along with",
+        "Planned around your service or program"
+      ],
+      "expectationParagraphs": [
+        "Worship brings together the hymns people grew up singing and the modern worship songs churches sing today, arranged for piano, acoustic guitar and two lead vocalists. The duo can lead songs for a congregation to sing or offer them as special music.",
+        "Song choices are planned with your pastor, worship leader or event organizer so they fit the service, season and setting, whether that is a Sunday service, a revival, a community concert, a church dinner or a memorial."
+      ],
+      "longDescription": "Worship is a faith-centered show built from hymns and modern worship songs, led on piano and acoustic guitar with two voices. It suits Sunday services, special music, community worship nights and church gatherings, and the songs are chosen with your leaders so they fit the purpose of the event.",
+      "artistExamples": "Chris Tomlin, Casting Crowns, MercyMe, Hillsong United, Maverick City Music, Lauren Daigle, Francesca Battistelli and traditional hymns",
+      "idealFor": [
+        "Sunday services",
+        "Special music",
+        "Worship nights",
+        "Revivals",
+        "Church dinners and events",
+        "Memorial services",
+        "Faith-based community concerts"
+      ],
+      "performanceFormats": [
+        "Full duo performance",
+        "Piano-led worship set",
+        "Acoustic guitar and vocals arrangement"
+      ],
+      "relatedShows": [
+        "home-for-the-holidays",
+        "songs-everyone-knows"
+      ],
+      "metaTitle": "Worship | Signature Live Music Show | A Change Of Plans",
+      "metaDescription": "Book Worship by A Change Of Plans, featuring hymns and modern worship songs for Northwest Ohio churches, services and faith-based events.",
+      "imageAlt": "Worship Signature Show by A Change Of Plans"
     }
   ]
 }
