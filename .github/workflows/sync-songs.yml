@@ -1,0 +1,38 @@
+name: Sync song list from Setlist Stage
+
+on:
+  schedule:
+    - cron: "23 */6 * * *" # every 6 hours
+  workflow_dispatch: # "Run workflow" button for an instant update
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sync-songs
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Rebuild data/songs.json from the app
+        env:
+          REPERTOIRE_TOKEN: w7b8xya4zy # request-page token; it's public on the QR code
+        run: node scripts/sync-songs.mjs
+      - name: Commit and publish if the list changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "Song list already up to date."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/songs.json
+          git commit -m "Sync song list from Setlist Stage"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages will rebuild on its own."
