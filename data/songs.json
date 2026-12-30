@@ -17,7 +17,7 @@
       ]
     },
     {
-      "title": "3:00 AM",
+      "title": "3 AM",
       "artist": "Matchbox Twenty",
       "instrument": "Guitar",
       "tags": [
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "title": "500 Miles",
+      "title": "500 Miles (I'm Gonna Be)",
       "artist": "The Proclaimers",
       "instrument": "Guitar",
       "tags": [
@@ -73,6 +73,14 @@
       ]
     },
     {
+      "title": "Africa",
+      "artist": "Toto",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Against The Wind",
       "artist": "Bob Seger",
       "instrument": "Guitar",
@@ -99,9 +107,9 @@
     {
       "title": "All My Loving",
       "artist": "The Beatles",
-      "instrument": "Piano",
+      "instrument": "Guitar",
       "tags": [
-        "piano"
+        "guitar"
       ]
     },
     {
@@ -123,9 +131,9 @@
     {
       "title": "All of That Love from Here",
       "artist": "Wynonna",
-      "instrument": "Piano",
+      "instrument": "Guitar",
       "tags": [
-        "piano"
+        "guitar"
       ]
     },
     {
@@ -161,6 +169,14 @@
       ]
     },
     {
+      "title": "America the Beautiful",
+      "artist": "Traditional",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "American Honey",
       "artist": "Lady A",
       "instrument": "Guitar",
@@ -182,6 +198,14 @@
       "instrument": "Piano",
       "tags": [
         "piano"
+      ]
+    },
+    {
+      "title": "Any Man of Mine",
+      "artist": "Shania Twain",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
       ]
     },
     {
@@ -217,8 +241,24 @@
       ]
     },
     {
+      "title": "Away in a Manger",
+      "artist": "Traditional Christmas",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Be Alright",
       "artist": "Dean Lewis",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Be Born in Me",
+      "artist": "Francesca Battistelli",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -249,8 +289,32 @@
       ]
     },
     {
+      "title": "Before He Cheats",
+      "artist": "Carrie Underwood",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
       "title": "Behind Blue Eyes",
       "artist": "The Who / Limp Bizkit",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Best Years of My Life",
+      "artist": "Misc",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -275,6 +339,14 @@
     {
       "title": "Blessed Assurance",
       "artist": "Traditional Hymn",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Blessings",
+      "artist": "Laura Story",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -369,11 +441,27 @@
       ]
     },
     {
+      "title": "Carpenter Boy",
+      "artist": "Misc",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Chicken Fried",
       "artist": "Zac Brown Band",
       "instrument": "Guitar",
       "tags": [
         "guitar"
+      ]
+    },
+    {
+      "title": "Christ Is My Firm Foundation",
+      "artist": "Traditional Hymn",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
       ]
     },
     {
@@ -457,6 +545,14 @@
       ]
     },
     {
+      "title": "Dancing with Memories",
+      "artist": "Misc",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Daylight",
       "artist": "David Kushner",
       "instrument": "Piano",
@@ -467,6 +563,14 @@
     {
       "title": "Desert Song",
       "artist": "Misc",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Do You Hear What I Hear",
+      "artist": "Traditional Christmas",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -523,6 +627,14 @@
     {
       "title": "Dust In The Wind",
       "artist": "Kansas",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Eternal Flame",
+      "artist": "The Bangles",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -601,6 +713,22 @@
       ]
     },
     {
+      "title": "Fire and Rain",
+      "artist": "James Taylor",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Firm Foundation (He Won't)",
+      "artist": "Maverick City Music",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Folsom Prison Blues",
       "artist": "Johnny Cash",
       "instrument": "Guitar",
@@ -633,6 +761,14 @@
       ]
     },
     {
+      "title": "Friends in Low Places",
+      "artist": "Garth Brooks",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
       "title": "Ghost Riders In The Sky",
       "artist": "Johnny Cash",
       "instrument": "Guitar",
@@ -649,8 +785,16 @@
       ]
     },
     {
-      "title": "Give Me One Reason",
-      "artist": "Tracy Chapman",
+      "title": "Give",
+      "artist": "Misc",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Give Thanks",
+      "artist": "Don Moen",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -659,6 +803,14 @@
     {
       "title": "Glorious Day",
       "artist": "Casting Crowns",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Glory",
+      "artist": "Misc",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -689,6 +841,14 @@
       ]
     },
     {
+      "title": "God Bless the USA",
+      "artist": "Lee Greenwood",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "God's Will",
       "artist": "Martina McBride",
       "instrument": "Piano",
@@ -697,8 +857,24 @@
       ]
     },
     {
+      "title": "Goodbye Earl",
+      "artist": "The Chicks",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
       "title": "Great Is Thy Faithfulness",
       "artist": "Traditional Hymn",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Grown-Up Christmas List",
+      "artist": "Amy Grant",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -714,6 +890,14 @@
     },
     {
       "title": "Hallelujah",
+      "artist": "Leonard Cohen",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Hallelujah (Wedding Version)",
       "artist": "Leonard Cohen",
       "instrument": "Piano",
       "tags": [
@@ -745,6 +929,38 @@
       ]
     },
     {
+      "title": "Happy Together",
+      "artist": "The Turtles",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Hard Fought Hallelujah",
+      "artist": "Brandon Lake",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Hark! The Herald Angels Sing",
+      "artist": "Traditional Christmas",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Harper Valley PTA",
+      "artist": "Jeannie C. Riley",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
       "title": "Harvest Moon",
       "artist": "Neil Young",
       "instrument": "Guitar",
@@ -761,11 +977,27 @@
       ]
     },
     {
+      "title": "Have Yourself a Merry Little Christmas",
+      "artist": "Traditional Christmas",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "He Knows My Name",
       "artist": "Tommy Walker",
       "instrument": "Piano",
       "tags": [
         "piano"
+      ]
+    },
+    {
+      "title": "Heads Carolina, Tails California",
+      "artist": "Jo Dee Messina",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
       ]
     },
     {
@@ -833,6 +1065,14 @@
       ]
     },
     {
+      "title": "Holy Forever",
+      "artist": "Chris Tomlin",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Holy Spirit",
       "artist": "Francesca Battistelli",
       "instrument": "Piano",
@@ -849,7 +1089,15 @@
       ]
     },
     {
-      "title": "Homecoming Queen?",
+      "title": "Home for the Holidays",
+      "artist": "Perry Como",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Homecoming Queen",
       "artist": "Kelsea Ballerini",
       "instrument": "Guitar",
       "tags": [
@@ -873,8 +1121,16 @@
       ]
     },
     {
-      "title": "House Of The Rising Sun",
+      "title": "House of the Rising Sun",
       "artist": "The Animals",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Household of Faith",
+      "artist": "Steve Green",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -907,6 +1163,14 @@
     {
       "title": "Hurt",
       "artist": "Johnny Cash",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "I Am",
+      "artist": "Nichole Nordeman",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -969,6 +1233,14 @@
       ]
     },
     {
+      "title": "I Think We're Alone Now",
+      "artist": "Tiffany",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
       "title": "I Want To Hold Your Hand",
       "artist": "The Beatles",
       "instrument": "Guitar",
@@ -1017,6 +1289,14 @@
       ]
     },
     {
+      "title": "In Jesus' Name (God of Possible)",
+      "artist": "Katy Nichole",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "In My Life",
       "artist": "The Beatles",
       "instrument": "Piano",
@@ -1038,6 +1318,14 @@
       "instrument": "Guitar",
       "tags": [
         "guitar"
+      ]
+    },
+    {
+      "title": "Into the Sea (It's Gonna Be OK)",
+      "artist": "Tasha Layton",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
       ]
     },
     {
@@ -1065,6 +1353,14 @@
       ]
     },
     {
+      "title": "It Is Well with My Soul",
+      "artist": "Traditional Hymn",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Jessie's Girl",
       "artist": "Rick Springfield",
       "instrument": "Piano",
@@ -1075,6 +1371,14 @@
     {
       "title": "Jesus Loves Me",
       "artist": "Traditional",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -1169,11 +1473,11 @@
       ]
     },
     {
-      "title": "Livin' On A Prayer",
+      "title": "Livin' on a Prayer",
       "artist": "Bon Jovi",
-      "instrument": "Piano",
+      "instrument": "Guitar",
       "tags": [
-        "piano"
+        "guitar"
       ]
     },
     {
@@ -1250,7 +1554,7 @@
     },
     {
       "title": "Margaritaville",
-      "artist": "Jimmy Buffet",
+      "artist": "Jimmy Buffett",
       "instrument": "Guitar",
       "tags": [
         "guitar"
@@ -1265,6 +1569,14 @@
       ]
     },
     {
+      "title": "Merry Christmas Darling",
+      "artist": "The Carpenters",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Morning Has Broken",
       "artist": "Misc",
       "instrument": "Piano",
@@ -1273,8 +1585,16 @@
       ]
     },
     {
+      "title": "Mountain Music",
+      "artist": "Alabama",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
       "title": "Mr. Bojangles",
-      "artist": "Jeffry Jeff Walker",
+      "artist": "Jerry Jeff Walker",
       "instrument": "Guitar",
       "tags": [
         "guitar"
@@ -1321,6 +1641,54 @@
       ]
     },
     {
+      "title": "O Come, All Ye Faithful",
+      "artist": "Traditional Christmas",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "O Come, All You Unfaithful",
+      "artist": "Sandra McCracken",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "O Come, O Come, Emmanuel",
+      "artist": "Traditional Christmas",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "O Holy Night / Holy Forever",
+      "artist": "Chris Tomlin",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "O Little Town of Bethlehem",
+      "artist": "Traditional Christmas",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Ob-La-Di, Ob-La-Da",
+      "artist": "The Beatles",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Ocean Eyes",
       "artist": "Billie Eilish",
       "instrument": "Guitar",
@@ -1345,8 +1713,16 @@
       ]
     },
     {
-      "title": "Only Here For a Little While",
+      "title": "Only Here for a Little While",
       "artist": "Billy Dean",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Only Love",
+      "artist": "Misc",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -1363,6 +1739,14 @@
     {
       "title": "Outside",
       "artist": "Staind",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Over You",
+      "artist": "Miranda Lambert",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -1505,6 +1889,14 @@
       ]
     },
     {
+      "title": "Rolling in the Deep",
+      "artist": "Adele",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Same Old Lang Syne",
       "artist": "Dan Fogelberg",
       "instrument": "Piano",
@@ -1529,11 +1921,35 @@
       ]
     },
     {
+      "title": "She's in Love with the Boy",
+      "artist": "Trisha Yearwood",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
       "title": "Shine",
       "artist": "Collective Soul",
       "instrument": "Guitar",
       "tags": [
         "guitar"
+      ]
+    },
+    {
+      "title": "Shine, Jesus, Shine",
+      "artist": "Graham Kendrick",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Silent Night",
+      "artist": "Traditional Christmas",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
       ]
     },
     {
@@ -1571,9 +1987,9 @@
     {
       "title": "So Far Away",
       "artist": "Staind",
-      "instrument": "Piano",
+      "instrument": "Guitar",
       "tags": [
-        "piano"
+        "guitar"
       ]
     },
     {
@@ -1641,6 +2057,14 @@
       ]
     },
     {
+      "title": "Start the Fire",
+      "artist": "Misc",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Still Rolling Stones",
       "artist": "Lauren Daigle",
       "instrument": "Piano",
@@ -1659,6 +2083,14 @@
     {
       "title": "Strawberry Wine",
       "artist": "Deana Carter",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Strokin'",
+      "artist": "Clarence Carter",
       "instrument": "Guitar",
       "tags": [
         "guitar"
@@ -1753,8 +2185,32 @@
       ]
     },
     {
+      "title": "The Battle Hymn of the Republic",
+      "artist": "Traditional",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "The Christmas Guest",
+      "artist": "Grandpa Jones",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
       "title": "The End of the World",
       "artist": "Skeeter Davis",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "The First Noel",
+      "artist": "Traditional Christmas",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -1771,6 +2227,30 @@
     {
       "title": "The House That Built Me",
       "artist": "Miranda Lambert",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "The Least, the Last and the Lost",
+      "artist": "Misc",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "The Only Exception",
+      "artist": "Paramore",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "The Rose",
+      "artist": "Bette Midler",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -1803,6 +2283,14 @@
     {
       "title": "The Times They Are A-Changin'",
       "artist": "Bob Dylan",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "The Twist",
+      "artist": "Chubby Checker",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -1811,17 +2299,25 @@
     {
       "title": "The Wreck of the Edmund Fitzgerald",
       "artist": "Gordon Lightfoot",
-      "instrument": "Piano",
+      "instrument": "Guitar",
       "tags": [
-        "piano"
+        "guitar"
       ]
     },
     {
-      "title": "These Boots Were Made for Walkin'",
+      "title": "These Boots Are Made for Walkin'",
       "artist": "Nancy Sinatra",
-      "instrument": "Piano",
+      "instrument": "Guitar",
       "tags": [
-        "piano"
+        "guitar"
+      ]
+    },
+    {
+      "title": "Things a Man Oughta Know",
+      "artist": "Lainey Wilson",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
       ]
     },
     {
@@ -1833,6 +2329,22 @@
       ]
     },
     {
+      "title": "This Land Is Your Land",
+      "artist": "Woody Guthrie",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "This Little Light of Mine",
+      "artist": "Traditional",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Through Glass",
       "artist": "Stone Sour",
       "instrument": "Guitar",
@@ -1841,7 +2353,7 @@
       ]
     },
     {
-      "title": "Til The Season Comes 'Round Again",
+      "title": "Til the Season Comes 'Round Again",
       "artist": "Kenny Rogers",
       "instrument": "Piano",
       "tags": [
@@ -1865,8 +2377,112 @@
       ]
     },
     {
+      "title": "Trading My Sorrows",
+      "artist": "Darrell Evans",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Train Song",
+      "artist": "Misc",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Trust and Obey",
+      "artist": "Traditional Hymn",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "Turn The Page",
       "artist": "Bob Seger",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Twinkling Lights",
+      "artist": "Misc",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Two More Bottles of Wine",
+      "artist": "Delbert McClinton",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Unwell",
+      "artist": "Matchbox Twenty",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Unwritten",
+      "artist": "Natasha Bedingfield",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Use Somebody",
+      "artist": "Kings of Leon",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Vampire",
+      "artist": "Olivia Rodrigo",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Vice",
+      "artist": "Miranda Lambert",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Victory in Jesus",
+      "artist": "Traditional Hymn",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Vincent",
+      "artist": "Don McLean",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
+      "title": "Wagon Wheel",
+      "artist": "Old Crow Medicine Show",
       "instrument": "Guitar",
       "tags": [
         "guitar"
@@ -1881,11 +2497,19 @@
       ]
     },
     {
-      "title": "Walking After Midnight",
+      "title": "Walkin' After Midnight",
       "artist": "Patsy Cline",
       "instrument": "Piano",
       "tags": [
         "piano"
+      ]
+    },
+    {
+      "title": "Wannabe",
+      "artist": "Spice Girls",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
       ]
     },
     {
@@ -1894,6 +2518,14 @@
       "instrument": "Guitar",
       "tags": [
         "guitar"
+      ]
+    },
+    {
+      "title": "Way Maker",
+      "artist": "Sinach",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
       ]
     },
     {
@@ -1929,8 +2561,24 @@
       ]
     },
     {
+      "title": "What a Strange Way to Save the World",
+      "artist": "4Him",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "What a Wonderful World",
       "artist": "Louis Armstrong",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "What Child Is This",
+      "artist": "Traditional Christmas",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -1985,6 +2633,30 @@
       ]
     },
     {
+      "title": "White Christmas",
+      "artist": "Bing Crosby",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Who Am I",
+      "artist": "Casting Crowns",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Whose Bed Have Your Boots Been Under?",
+      "artist": "Shania Twain",
+      "instrument": "Guitar",
+      "tags": [
+        "guitar"
+      ]
+    },
+    {
       "title": "Wicked Game",
       "artist": "Chris Isaak",
       "instrument": "Piano",
@@ -1995,6 +2667,14 @@
     {
       "title": "Wild World",
       "artist": "Cat Stevens",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "Winter Wonderland",
+      "artist": "Traditional Christmas",
       "instrument": "Piano",
       "tags": [
         "piano"
@@ -2025,11 +2705,43 @@
       ]
     },
     {
+      "title": "You Are the Reason",
+      "artist": "Calum Scott",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
       "title": "You Don't Know How It Feels",
       "artist": "Tom Petty",
       "instrument": "Guitar",
       "tags": [
         "guitar"
+      ]
+    },
+    {
+      "title": "You Were",
+      "artist": "Misc",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "You're a Grand Old Flag",
+      "artist": "Traditional",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
+      ]
+    },
+    {
+      "title": "You're So Vain",
+      "artist": "Carly Simon",
+      "instrument": "Piano",
+      "tags": [
+        "piano"
       ]
     },
     {
@@ -2042,7 +2754,7 @@
     },
     {
       "title": "Zombie",
-      "artist": "Cranberries",
+      "artist": "The Cranberries",
       "instrument": "Guitar",
       "tags": [
         "guitar"
